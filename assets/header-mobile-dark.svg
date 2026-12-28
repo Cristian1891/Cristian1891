@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 576" width="400" height="576" role="img" aria-labelledby="title desc">
+  <title id="title">Cristian Raúl Ovejero, Full Stack Developer</title>
+  <desc id="desc">Cristian Raúl Ovejero. Full Stack Developer, Licenciado en Sistemas y docente. Recorrido: 2021, carrera Frontend React en CoderHouse y tutor académico. 2022, carrera Full Stack en CoderHouse, Angular y Git. 2023, másters en itoo: PHP, APIs REST con Laravel y e-commerce. 2025, profesor en CoderHouse y freelance full stack. Hoy, IA aplicada con LLM, agentes y n8n. Disponible para nuevas oportunidades.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; }
+    .mask { animation: mask 900ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .in { animation: in 600ms cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .draw { transform-box: fill-box; animation: draw 1600ms cubic-bezier(0.25, 0.1, 0.25, 1) 450ms both; }
+    .draw-x { transform-origin: 0 50%; animation-name: draw-x; }
+    .draw-y { transform-origin: 50% 0; animation-name: draw-y; }
+    .pop { transform-box: fill-box; transform-origin: center; animation: pop 450ms cubic-bezier(0.23, 1, 0.32, 1) both; }
+    .ring { transform-box: fill-box; transform-origin: center; opacity: 0; animation: ring 1300ms cubic-bezier(0.16, 1, 0.3, 1) 2; }
+    @keyframes mask { from { transform: translateY(105%); } to { transform: none; } }
+    @keyframes in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    @keyframes draw-x { from { transform: scaleX(0); } to { transform: none; } }
+    @keyframes draw-y { from { transform: scaleY(0); } to { transform: none; } }
+    @keyframes pop { from { opacity: 0; transform: scale(0.4); } to { opacity: 1; transform: none; } }
+    @keyframes ring { 0% { opacity: 0.5; transform: scale(1); } 100% { opacity: 0; transform: scale(2.8); } }
+    @media (prefers-reduced-motion: reduce) {
+      .mask, .in, .draw, .pop { animation: none; }
+      .ring { display: none; }
+    }
+  </style>
+
+  <clipPath id="clip-name"><rect x="-8" y="0" width="416" height="44"/></clipPath>
+  <g clip-path="url(#clip-name)">
+    <text class="mask" x="0" y="34" font-size="31" font-weight="700" letter-spacing="-0.6" fill="#F0F6FC">Cristian Raúl Ovejero</text>
+  </g>
+  <text class="in" style="animation-delay: 180ms" x="0" y="64" font-size="15" fill="#9198A1">Full Stack Developer · Docente</text>
+  <text class="in" style="animation-delay: 220ms" x="0" y="86" font-size="15" fill="#9198A1">Licenciado en Sistemas (UNLa)</text>
+
+  <rect class="draw draw-y" x="5.25" y="136" width="1.5" height="414" fill="#3D444D"/>
+
+  <circle class="pop" style="animation-delay: 450ms" cx="6" cy="136" r="5.5" fill="#0D1117" stroke="#8CB4E6" stroke-width="1.5"/>
+  <text class="in mono" style="animation-delay: 480ms" x="26" y="141" font-size="14" fill="#8CB4E6">2021</text>
+  <text class="in" style="animation-delay: 520ms" x="26" y="166" font-size="17" font-weight="600" fill="#F0F6FC">Frontend React</text>
+  <text class="in" style="animation-delay: 560ms" x="26" y="188" font-size="14" fill="#9198A1">Carrera Frontend React · Tutor académico</text>
+
+  <circle class="pop" style="animation-delay: 707ms" cx="6" cy="222" r="5.5" fill="#0D1117" stroke="#8CB4E6" stroke-width="1.5"/>
+  <text class="in mono" style="animation-delay: 737ms" x="26" y="227" font-size="14" fill="#8CB4E6">2022</text>
+  <text class="in" style="animation-delay: 777ms" x="26" y="252" font-size="17" font-weight="600" fill="#F0F6FC">Full Stack</text>
+  <text class="in" style="animation-delay: 817ms" x="26" y="274" font-size="14" fill="#9198A1">Carrera Full Stack · Angular · Git</text>
+
+  <circle class="pop" style="animation-delay: 855ms" cx="6" cy="308" r="5.5" fill="#0D1117" stroke="#8CB4E6" stroke-width="1.5"/>
+  <text class="in mono" style="animation-delay: 885ms" x="26" y="313" font-size="14" fill="#8CB4E6">2023</text>
+  <text class="in" style="animation-delay: 925ms" x="26" y="338" font-size="17" font-weight="600" fill="#F0F6FC">PHP y APIs REST</text>
+  <text class="in" style="animation-delay: 965ms" x="26" y="360" font-size="14" fill="#9198A1">Másters en itoo · Laravel · E-commerce</text>
+
+  <circle class="pop" style="animation-delay: 1028ms" cx="6" cy="394" r="5.5" fill="#0D1117" stroke="#8CB4E6" stroke-width="1.5"/>
+  <text class="in mono" style="animation-delay: 1058ms" x="26" y="399" font-size="14" fill="#8CB4E6">2025</text>
+  <text class="in" style="animation-delay: 1098ms" x="26" y="424" font-size="17" font-weight="600" fill="#F0F6FC">Profesor</text>
+  <text class="in" style="animation-delay: 1138ms" x="26" y="446" font-size="14" fill="#9198A1">En CoderHouse · Freelance full stack</text>
+
+  <circle class="pop" style="animation-delay: 1299ms" cx="6" cy="480" r="5.5" fill="#8CB4E6" stroke="#8CB4E6" stroke-width="1.5"/>
+  <circle class="ring" style="animation-delay: 1549ms" cx="6" cy="480" r="5.5" fill="none" stroke="#8CB4E6" stroke-width="1.5"/>
+  <text class="in mono" style="animation-delay: 1329ms" x="26" y="485" font-size="14" fill="#8CB4E6">Hoy</text>
+  <text class="in" style="animation-delay: 1369ms" x="26" y="510" font-size="17" font-weight="600" fill="#F0F6FC">IA aplicada</text>
+  <text class="in" style="animation-delay: 1409ms" x="26" y="532" font-size="14" fill="#9198A1">LLM · agentes · n8n</text>
+  <text class="in" style="animation-delay: 1449ms" x="26" y="554" font-size="14" font-weight="600" fill="#8CB4E6">Disponible</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 416" width="830" height="416" role="img" aria-labelledby="title desc">
+  <title id="title">Stack de Cristian Raúl Ovejero</title>
+  <desc id="desc">Stack. Frontend: React, Angular, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Bootstrap. Backend: Node.js, Express, APIs REST, PHP, .NET, Java con Spring Boot, Python con Django. Datos: MySQL, PostgreSQL, SQL Server, MongoDB. IA: LLM, Prompt Engineering, agentes de IA, Ollama, OpenRouter, Open WebUI, n8n. Herramientas: AWS, Docker, Git, GitHub, GitLab, Linux, Scrum, Kanban. Resaltado: React, Node.js, APIs REST, MySQL y AWS, lo que uso en mis proyectos freelance.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;, monospace; }
+  </style>
+
+  <rect x="0" y="0" width="830" height="1" fill="#3D444D"/>
+  <text class="mono" x="0" y="31" font-size="13" fill="#9198A1">frontend</text>
+  <text x="170" y="31" font-size="16" fill="#9198A1"><tspan font-weight="600" fill="#F0F6FC">React</tspan> · Angular · TypeScript · JavaScript</text>
+  <text x="170" y="57" font-size="16" fill="#9198A1">HTML5 · CSS3 · Tailwind CSS · Bootstrap</text>
+  <rect x="0" y="78" width="830" height="1" fill="#3D444D"/>
+  <text class="mono" x="0" y="109" font-size="13" fill="#9198A1">backend</text>
+  <text x="170" y="109" font-size="16" fill="#9198A1"><tspan font-weight="600" fill="#F0F6FC">Node.js</tspan> · Express · <tspan font-weight="600" fill="#F0F6FC">APIs REST</tspan> · PHP · .NET</text>
+  <text x="170" y="135" font-size="16" fill="#9198A1">Java con Spring Boot · Python con Django</text>
+  <rect x="0" y="156" width="830" height="1" fill="#3D444D"/>
+  <text class="mono" x="0" y="187" font-size="13" fill="#9198A1">datos</text>
+  <text x="170" y="187" font-size="16" fill="#9198A1"><tspan font-weight="600" fill="#F0F6FC">MySQL</tspan> · PostgreSQL · SQL Server · MongoDB</text>
+  <rect x="0" y="208" width="830" height="1" fill="#3D444D"/>
+  <text class="mono" x="0" y="239" font-size="13" fill="#9198A1">ia</text>
+  <text x="170" y="239" font-size="16" fill="#9198A1">LLM · Prompt Engineering · agentes de IA</text>
+  <text x="170" y="265" font-size="16" fill="#9198A1">Ollama · OpenRouter · Open WebUI · n8n</text>
+  <rect x="0" y="286" width="830" height="1" fill="#3D444D"/>
+  <text class="mono" x="0" y="317" font-size="13" fill="#9198A1">herramientas</text>
+  <text x="170" y="317" font-size="16" fill="#9198A1"><tspan font-weight="600" fill="#F0F6FC">AWS</tspan> · Docker · Git · GitHub · GitLab</text>
+  <text x="170" y="343" font-size="16" fill="#9198A1">Linux · Scrum · Kanban</text>
+  <rect x="0" y="364" width="830" height="1" fill="#3D444D"/>
+  <text x="0" y="394" font-size="13" fill="#9198A1">Resaltado: lo que uso en mis proyectos freelance.</text>
+</svg>
