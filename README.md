@@ -1,72 +1,104 @@
-# 👋 Hola, soy Cristian Raúl Ovejero
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/header-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Cristian Raúl Ovejero. Full Stack Developer, Licenciado en Sistemas y docente. Recorrido: 2021, carrera Frontend React en CoderHouse y tutor académico. 2022, carrera Full Stack en CoderHouse, Angular y Git. 2023, másters en itoo: PHP, APIs REST con Laravel y e-commerce. 2025, profesor en CoderHouse y freelance full stack. Hoy, IA aplicada con LLM, agentes y n8n. Disponible para nuevas oportunidades.">
+</picture>
 
-### Full Stack Developer | React.js · Node.js · Angular · TypeScript
+[LinkedIn]([COMPLETAR: URL de LinkedIn]) · [Email](mailto:cristianovejero1891@gmail.com) · [COMPLETAR: ubicación]
 
-Desarrollador Full Stack con más de 4 años de experiencia en desarrollo web y formación universitaria en la **Universidad Nacional de Lanús (UNLa)**.
+<br>
 
-Actualmente trabajo como **Freelance** y como **Tutor Académico en CoderHouse**, donde mentoreé a más de 200 estudiantes en JavaScript, React.js, Angular y Backend.
+### Qué hago
 
----
+**Desarrollo full stack.** Hago aplicaciones web para clientes como freelance, desde los requerimientos hasta el despliegue en producción, con React, Node.js, MySQL, APIs REST y AWS.
 
-## 🛠️ Tecnologías
+**Docencia.** Soy profesor en CoderHouse. Doy clases en vivo de JavaScript, Python, SQL, React, Angular y Backend, y corrijo las entregas con devoluciones técnicas.
 
-**Frontend**
+**IA aplicada.** Integro modelos de lenguaje en asistentes conversacionales conectados a bases de datos, con Ollama, OpenRouter, Open WebUI y n8n.
 
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+<br>
 
-**Backend**
+### Proyectos
 
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat&logo=node.js&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+**[Asistente Virtual UNLa]([COMPLETAR: URL del repo])**<br>
+Mi tesis de grado: un asistente virtual para la Universidad Nacional de Lanús.<br>
+<sub>IA · NLP · [COMPLETAR: qué consultas responde y con qué tecnologías está hecho]</sub>
 
-**Base de datos**
+**[Valores Sinaí]([COMPLETAR: URL del repo])**<br>
+Sitio web para una asociación civil.<br>
+<sub>React · TypeScript · Vite · [Ver el sitio]([COMPLETAR: URL del sitio publicado, o borrá este enlace])</sub>
 
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
+<br>
 
-**DevOps / Cloud**
+### De la formación al código
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+Cada curso que hice en CoderHouse terminó en un proyecto final publicado acá. Están ordenados de lo más básico a lo más avanzado.
 
----
+| Formación | Proyecto | Tecnologías |
+| --- | --- | --- |
+| Desarrollo Web | [Residencias-Platino](https://github.com/Cristian1891/Residencias-Platino) | HTML · CSS |
+| JavaScript | [E-commerce-Proyecto-Final](https://github.com/Cristian1891/E-commerce-Proyecto-Final) | HTML · CSS · JavaScript |
+| React.js | [AppReact](https://github.com/Cristian1891/proyecto_final_react) | React · JavaScript |
+| Angular | [Proyecto-Final-Angular](https://github.com/Cristian1891/Proyecto-Final-Angular) | Angular · TypeScript |
+| Backend | [ProyectoFinalBackEnd](https://github.com/Cristian1891/ProyectoFinalBackEnd) | Node.js · Express |
+| Licenciatura en Sistemas, UNLa | [Asistente Virtual UNLa]([COMPLETAR: URL del repo]) (tesis) | IA · NLP |
 
-## 🚀 Proyectos destacados
+<br>
 
-### 🏆 Proyectos reales y académicos avanzados
+### Stack
 
-| Proyecto | Descripción | Tecnologías |
-|---|---|---|
-| [🤖 Asistente Virtual UNLa](https://github.com/MauroLucas/asistente-virtual-unla) | Tesis de grado — Asistente virtual para la Universidad Nacional de Lanús | IA / NLP |
-| [🏠 Valores Sinaí](https://github.com/Cristian1891/valores_sinai) | Sitio web para una asociación civil | React · TypeScript · Vite |
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/stack-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="Frontend: React, Angular, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Bootstrap. Backend: Node.js, Express, APIs REST, PHP, .NET, Java con Spring Boot, Python con Django. Datos: MySQL, PostgreSQL, SQL Server, MongoDB. IA: LLM, Prompt Engineering, agentes de IA, Ollama, OpenRouter, Open WebUI, n8n. Herramientas: AWS, Docker, Git, GitHub, GitLab, Linux, Scrum, Kanban.">
+</picture>
 
-### 📚 Proyectos finales de formación — CoderHouse
+<br>
 
-| Proyecto | Descripción | Tecnologías |
-|---|---|---|
-| [⚙️ ProyectoFinalBackEnd](https://github.com/Cristian1891/ProyectoFinalBackEnd) | Proyecto final del curso de Backend | Node.js · Express |
-| [⚛️ AppReact](https://github.com/Cristian1891/AppReact) | Proyecto final del curso de React.js | React · JavaScript |
-| [🅰️ Proyecto-Final-Angular](https://github.com/Cristian1891/Proyecto-Final-Angular) | Proyecto final del curso de Angular | Angular · TypeScript |
-| [🛒 E-commerce-Proyecto-Final](https://github.com/Cristian1891/E-commerce-Proyecto-Final) | Proyecto final del curso de JavaScript | HTML · CSS · JavaScript |
-| [🌐 Residencias-Platino](https://github.com/Cristian1891/Residencias-Platino) | Proyecto final del curso de Desarrollo Web | HTML · CSS |
+### Docencia
 
----
+Estoy en CoderHouse desde 2021: empecé como tutor académico y desde 2025 soy profesor. Acompañé a más de 200 estudiantes en JavaScript, Python, SQL, React, Angular y Backend. Corrijo preentregas y proyectos finales, y respondo consultas técnicas también fuera de clase.
 
-## 📫 Contacto
+<br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/cristian-ovejero-05ab13156/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:cristianovejero1891@gmail.com)
+### Formación
 
----
+**Licenciatura en Sistemas**, Universidad Nacional de Lanús. Trabajo Final Integrador aprobado con 10/10.<br>
+**Analista Programador Universitario**, Universidad Nacional de Lanús.
 
-🌎 Presidente Derqui, Buenos Aires, Argentina &nbsp;
+<details>
+<summary>Certificados</summary>
+<br>
+
+- Carrera Full Stack Developer, CoderHouse (2022)
+- Carrera Frontend Angular, CoderHouse (2022)
+- Carrera Frontend React.js, CoderHouse (2021)
+- Curso Profesional de Git y GitHub, Platzi (2022)
+- Curso Profesional de JavaScript, Platzi (2021)
+- Curso de React.js, Platzi (2021)
+- Análisis de Datos con Python: Pandas y Matplotlib, Udemy (2021)
+- Máster en JavaScript: ECMAScript, Angular 9+, React y NodeJS, itoo (2023)
+- Máster en API RESTful con PHP 8, Laravel 8 y CodeIgniter 4, itoo (2023)
+- Máster en Front-End: WordPress, PHP y Angular, itoo (2023)
+- Sistemas E-Commerce con PHP 8 y pagos online, itoo (2023)
+
+</details>
+
+<br>
+
+### Contacto
+
+Busco sumarme a un equipo de tecnología donde pueda aportar desarrollo web e inteligencia artificial.
+
+[LinkedIn]([COMPLETAR: URL de LinkedIn]) · [cristianovejero1891@gmail.com](mailto:cristianovejero1891@gmail.com)<br>
+Español nativo · Inglés intermedio (B1)
+
+<details>
+<summary>English summary</summary>
+<br>
+
+Full Stack Developer with a degree in Systems from Universidad Nacional de Lanús. I build web applications with React, Node.js, MySQL, REST APIs and AWS, and I integrate large language models into conversational assistants connected to databases. I have taught at CoderHouse since 2021, first as a teaching assistant and now as an instructor, and I have mentored more than 200 students. Open to new opportunities. Spanish: native. English: intermediate (B1).
+
+</details>
